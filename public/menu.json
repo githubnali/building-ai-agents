@@ -1,0 +1,7 @@
+[
+    {"id": 1, "name": "Chicken Dumb Biryani", "pricePaise": 25000},
+    {"id": 2, "name": "Paneer Butter Masala", "pricePaise": 20000},
+    {"id": 3, "name": "Veg Fried Rice", "pricePaise": 15000},
+    {"id": 4, "name": "Mutton Rogan Josh", "pricePaise": 30000},
+    {"id": 5, "name": "Gulab Jamun", "pricePaise": 5000}
+]
